@@ -67,51 +67,6 @@ The course covered data-intensive programming with Apache Spark on Databricks: D
 7. **Window Functions**: Using window functions for ranking and aggregations
 8. **Caching Strategy**: Strategic use of caching for repeatedly used DataFrames
 
-## Project Structure
-
-```
-DIP/
-├── Exercise-1-python.py          # Introduction exercises
-├── Exercise-2-python.py          # DataFrame operations
-├── Exercise-3-python.py          # RDDs and advanced processing
-├── Exercise-4-python.py          # ML and streaming
-├── Exercise-5-python.py          # Storage formats
-├── GroupAssignment-python.py     # Comprehensive project
-├── Document/                     # Course materials and PDFs
-├── video_game_sales.csv          # Sample dataset
-└── part-00000.parquet           # Sample Parquet file
-```
-
-## Running the Exercises
-
-All exercises are designed to run on **Azure Databricks**. To execute:
-
-1. Import the notebook files into your Databricks workspace
-2. Ensure access to the Azure Storage Account containers:
-   - `shared` container (read-only)
-   - `students` container (read-write)
-3. Configure the storage paths according to your setup
-4. Run the cells sequentially
-
-## Course Outcomes
-
-By completing these exercises, I gained:
-
-- **Proficiency** in Apache Spark and PySpark
-- **Understanding** of distributed data processing concepts
-- **Experience** with real-world data analysis scenarios
-- **Skills** in optimizing Spark applications
-- **Knowledge** of various data storage formats and their trade-offs
-- **Ability** to implement machine learning pipelines at scale
-- **Expertise** in streaming data processing
-
-## Notes
-
-- All code was written and tested on Azure Databricks platform
-- Exercises use Python 3.x with PySpark
-- Some exercises reference shared datasets stored in Azure Data Lake Storage Gen2
-- The group assignment demonstrates advanced concepts and optimization techniques
-
 ---
 
 **Course**: COMP.CS.320 Data-Intensive Programming  
