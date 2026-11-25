@@ -1,10 +1,6 @@
-# Data-Intensive Programming Course Exercises
+# Spark Data Processing Exercises
 
-This repository contains all exercise files from the **COMP.CS.320 Data-Intensive Programming** course. All exercises were implemented using **Python** and executed on **Azure Databricks** platform.
-
-## Course Overview
-
-This course focused on processing large-scale data using distributed computing frameworks, primarily Apache Spark. The exercises covered fundamental concepts of data-intensive programming, including data manipulation, analysis, streaming, machine learning, and various data storage formats.
+PySpark exercises and a group assignment from Tampere University’s COMP.CS.320 Data-Intensive Programming course. The work uses Azure Databricks to practice distributed transformations, Structured Streaming, Spark ML, and storage with CSV, Parquet, and Delta Lake.
 
 ## Technologies & Tools
 
